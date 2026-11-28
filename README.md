@@ -1,6 +1,9 @@
 # Readme
 
-Based on `https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose`
+Based on [https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose)
+
+## SSL
+- for using ssl, replace `nginx-conf/default.conf` with `nginx-ssl.conf`
 
 ## Command
 - `docker compose up -d`
